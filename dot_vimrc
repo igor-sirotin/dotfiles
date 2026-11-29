@@ -7,3 +7,13 @@ call plug#end()
 
 silent! colorscheme jb
 set mouse=a
+
+" mouse=a hands mouse drags to Vim (Visual mode), so the terminal itself has no
+" selection and Cmd+C copies nothing. Copy the Visual selection to the macOS
+" clipboard when the mouse button is released instead. Double/triple/quadruple
+" clicks (word/line/block selection) report their own release keys.
+if executable('pbcopy')
+  for s:key in ['<LeftRelease>', '<2-LeftRelease>', '<3-LeftRelease>', '<4-LeftRelease>']
+    execute 'vnoremap <silent>' s:key s:key . 'y:call system("pbcopy", @")<CR>gv'
+  endfor
+endif
