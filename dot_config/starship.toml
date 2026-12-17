@@ -26,6 +26,10 @@ style = "bg:#f9a600 fg:black"
 symbol = "☁ "
 format = "[](fg:black bg:#f9a600)[ $symbol$profile]($style)[](fg:#f9a600 bg:black)"
 
+# Never show gcloud in the prompt: its default format prints the account email.
+[gcloud]
+disabled = true
+
 [character]
 success_symbol = "[❯](#ff9400)"
 error_symbol = "[✗](#ff4b00)"
