@@ -1,27 +1,39 @@
 {
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.13.0",
   "schemes" : [
     {
-      "scrolling" : {
-        "speed" : 0,
-        "acceleration" : 1,
-        "reverse" : {
-          "vertical" : true,
-          "horizontal" : false
-        },
-        "distance" : {
-          "vertical" : 2,
-          "horizontal" : 3
-        }
-      },
       "if" : {
         "device" : {
-          "vendorID" : "0x46d",
+          "category" : "mouse"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 1,
+        "disableAcceleration" : false,
+        "speed" : "unset"
+      }
+    },
+    {
+      "if" : {
+        "device" : {
           "category" : "mouse",
           "productID" : "0xb023",
-          "productName" : "MX Master 3"
+          "productName" : "MX Master 3",
+          "vendorID" : "0x46d"
         }
+      },
+      "scrolling" : {
+        "acceleration" : 1,
+        "distance" : {
+          "horizontal" : 3,
+          "vertical" : 2
+        },
+        "reverse" : {
+          "horizontal" : false,
+          "vertical" : true
+        },
+        "speed" : 0
       }
     }
-  ],
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.10.0"
+  ]
 }
