@@ -26,12 +26,9 @@ style = "bg:#f9a600 fg:black"
 symbol = "☁ "
 format = "[](fg:black bg:#f9a600)[ $symbol$profile]($style)[](fg:#f9a600 bg:black)"
 
-# The default format prints `$account(@$domain)`, i.e. the full login email.
-# Show only the active project so the email never lands in the prompt.
+# Never show gcloud in the prompt: its default format prints the account email.
 [gcloud]
-style = "bg:#f9a600 fg:black"
-symbol = "󱇶 "
-format = "[](fg:black bg:#f9a600)[ $symbol$project]($style)[](fg:#f9a600 bg:black)"
+disabled = true
 
 [character]
 success_symbol = "[❯](#ff9400)"
