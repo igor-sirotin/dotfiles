@@ -13,8 +13,8 @@ if [ -n "$HOMEBREW_PREFIX" ]; then
     export PATH="$HOMEBREW_PREFIX/sbin:$PATH"
 fi
 export PATH="$HOME/go/bin:$PATH"
-export PATH="$HOME/.nimble/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
+export PATH="$HOME/.nimble/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.local/logosctl/bin:$PATH"
 export PATH="$HOME/.local/lgpm/bin:$PATH"
